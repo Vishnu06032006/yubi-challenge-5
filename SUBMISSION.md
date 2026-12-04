@@ -2,7 +2,7 @@ Submission Header: Problem 5 - Autonomous Portfolio Management System
 Candidate Name: Vishnuvardhan K
 Institution & Roll Identifier: College of Engineering, Guindy, Anna University | 2023103569
 GitHub Repository Link: https://github.com/Vishnu06032006/yubi-challenge-5
-Target Commit Hash: 466fad2
+Target Commit Hash: b9cfd9c66df4b059656913c9b8fa1bb406d6e0f6
 
 ## 1. Problem Definition
 Engineer a multi-agent system to manage 50 distinct client accounts continuously across a 24-month horizon with zero compliance breaches and zero unsuitable executed trades.
