@@ -7,5 +7,4 @@ Multi-agent portfolio management system managing **50 distinct client accounts**
 Run the full build, 24-month simulation, and test suite (completes well within the 3-minute budget):
 
 ```bash
-docker compose up --build --abort-on-container-exit"# Portfolio-Management-System" 
-"# yubi-challenge-5" 
+docker compose up --build --abort-on-container-exit
